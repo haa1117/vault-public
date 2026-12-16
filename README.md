@@ -4,7 +4,7 @@
 
 # VAULT: Sponsored Challenges
 
-**Design implementation and later features on an existing app for sponsored photo and video challenges.**
+**A web app we created where sponsors fund challenges that people enter with a photo or video.**
 
 **Web**<br/>
 React · TypeScript · Supabase
@@ -17,7 +17,7 @@ React · TypeScript · Supabase
 <img src="assets/screenshots/vault-challenges.webp" width="230" alt="Challenge feed with sample challenges" />
 &nbsp;&nbsp;&nbsp;
 <img src="assets/screenshots/vault-showcase.webp" width="230" alt="Showcase feed with a sample photo post" />
-<br/><sub>Screens in the new design, with sample content.</sub>
+<br/><sub>Screens from the app, with sample content.</sub>
 
 </div>
 
@@ -25,23 +25,23 @@ React · TypeScript · Supabase
 
 ## Links
 
-- Client's web app: [app.vaultchallenges.com](https://app.vaultchallenges.com)
+- Open the app: [app.vaultchallenges.com](https://app.vaultchallenges.com)
 
-## Our Scope
+## Overview
 
-VAULT is the client's **existing product**. Our work is the **design implementation** across its screens, including foldable layouts, and **features added later**, such as challenge reporting. We did not create the original product.
+We created VAULT, a mobile-first web app for sponsored photo and video challenges. Sponsors set up challenges with prizes, people enter with a photo or video, and others vote and comment. It also has sports picks, a showcase feed, direct messages, a wallet and notifications, with layouts for foldable phones.
 
 ## Project at a Glance
 
 | | |
 |---|---|
-| **Client work** | Existing photo and video challenge app |
-| **Our part** | Design implementation and later features |
+| **What it is** | Photo and video challenge app, created by us |
+| **Users** | Sponsors and creators |
 | **Platform** | Web, installable |
 
 ## Project Showcase
 
-The images are app screens in the new design with sample sponsors and content.
+The images are app screens with sample sponsors and content.
 
 <table>
   <tr>
@@ -51,28 +51,30 @@ The images are app screens in the new design with sample sponsors and content.
   </tr>
 </table>
 
-## What the Product Includes
+## Key Features
 
-- **Challenges.** Sponsors set them; people enter photos or videos.
+- **Challenges.** Sponsors set them up with prizes; people enter photos or videos.
 - **Voting and comments.** Community feedback on entries.
 - **Showcase.** A feed of posts.
-- **Messages and notifications.** Keep people up to date.
+- **Sports picks.** Picks alongside the challenges.
+- **Messages and notifications.** Direct messages and alerts, plus a wallet.
+- **Foldable layouts.** Screens adapt to dual-screen and unfolded devices.
 
 ## Engineering Highlights
 
-### Restyling a working product
-- **Problem:** a redesign can break flows that already work.
-- **Approach:** the new design was applied screen by screen over the existing behaviour.
-- **Outcome:** a consistent look without rebuilding the product.
+### Two sides to one challenge
+- **Problem:** a challenge involves a sponsor who funds it and people who enter it.
+- **Approach:** sponsors set up challenges with prizes, entries are a photo or video, and others vote and comment.
+- **Outcome:** each challenge runs from set-up to entries and votes in one app.
 
 ### Foldable layouts
 - **Problem:** foldable phones show either a narrow or a wide screen.
-- **Approach:** layouts were added for the dual-screen form factor.
+- **Approach:** layouts built for the dual-screen form factor.
 - **Outcome:** screens make use of the extra width.
 
 ### Reporting a challenge
 - **Problem:** communities need a way to flag content.
-- **Approach:** a reporting flow was added for challenges.
+- **Approach:** a reporting flow for challenges.
 - **Outcome:** problems can be raised from inside the app.
 
 More: [docs/ENGINEERING_CHALLENGES.md](docs/ENGINEERING_CHALLENGES.md).
@@ -95,7 +97,7 @@ flowchart TD
         N1_0["Components"]
         N1_1["Foldable layouts"]
     end
-    subgraph L2["Existing backend"]
+    subgraph L2["Backend"]
         N2_0["Database"]
         N2_1["Auth"]
         N2_2["Storage"]
@@ -111,7 +113,7 @@ Details: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 | Layer | Technology |
 |---|---|
 | Front end | React 19, TypeScript, TanStack Start and Query, Vite, Tailwind CSS, Radix, Motion |
-| Backend (existing) | Supabase |
+| Backend | Supabase |
 
 ## Documentation
 

@@ -1,6 +1,6 @@
 # Architecture
 
-Our changes sit in the front end over the client's existing backend.
+A React front end over a Supabase backend.
 
 ![System overview](../assets/diagrams/system-overview.svg)
 
@@ -16,7 +16,7 @@ flowchart TD
         N1_0["Components"]
         N1_1["Foldable layouts"]
     end
-    subgraph L2["Existing backend"]
+    subgraph L2["Backend"]
         N2_0["Database"]
         N2_1["Auth"]
         N2_2["Storage"]
@@ -31,13 +31,13 @@ flowchart TD
 |---|---|
 | Screens | Challenges, Showcase, Sponsor, Messages |
 | Design system | Components, Foldable layouts |
-| Existing backend | Database, Auth, Storage |
+| Backend | Database, Auth, Storage |
 
 ## Main flow
 
-1. Take the design for a screen.
-2. Apply it to the existing screen and its states.
-3. Check narrow and foldable layouts.
-4. Add features such as reporting.
+1. A sponsor sets up a challenge with a prize.
+2. People enter with a photo or video.
+3. Others vote and comment.
+4. A challenge can be reported from inside the app.
 
 The labels here are conceptual. They do not reproduce production identifiers.

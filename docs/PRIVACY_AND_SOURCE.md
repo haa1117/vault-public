@@ -2,7 +2,7 @@
 
 ## What this repository is
 
-A portfolio showcase that describes the work on VAULT: Sponsored Challenges. It is not a source distribution.
+A portfolio showcase of VAULT: Sponsored Challenges, which we created. It is not a source distribution.
 
 ## What is published
 
@@ -22,4 +22,4 @@ A portfolio showcase that describes the work on VAULT: Sponsored Challenges. It 
 
 ## How the descriptions were produced
 
-The project was inspected read-only. Where behaviour could not be confirmed it is worded conservatively or left out. No usage, rating or revenue figures are given.
+Where behaviour could not be confirmed it is worded conservatively or left out. No usage, rating or revenue figures are given.

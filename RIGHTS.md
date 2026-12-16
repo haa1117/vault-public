@@ -1,6 +1,6 @@
 # Rights and Usage
 
-This repository is a portfolio case study of work on "VAULT: Sponsored Challenges".
+This repository is a portfolio case study of "VAULT: Sponsored Challenges", which we created.
 
 - Production source code is private and is not part of this repository. No licence to it is granted.
 - The text, diagrams and screenshots here are provided for demonstration and evaluation. You may read and link to them.

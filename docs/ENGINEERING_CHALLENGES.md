@@ -1,20 +1,18 @@
 # Engineering Challenges
 
-## 1. Restyling a working product
+## 1. Two sides to one challenge
 
-**Problem:** a redesign can break flows that already work.
+**Problem:** a challenge involves a sponsor who funds it and people who enter it.
 
-**Approach:** the new design was applied screen by screen over the existing behaviour.
+**Approach:** sponsors set up challenges with prizes, entries are a photo or video, and others vote and comment.
 
-**Trade-off:** existing structure limits how far layouts can change.
-
-**Outcome:** a consistent look without rebuilding the product.
+**Outcome:** each challenge runs from set-up to entries and votes in one app.
 
 ## 2. Foldable layouts
 
 **Problem:** foldable phones show either a narrow or a wide screen.
 
-**Approach:** layouts were added for the dual-screen form factor.
+**Approach:** layouts built for the dual-screen form factor.
 
 **Trade-off:** another layout to check for every change.
 
@@ -24,7 +22,7 @@
 
 **Problem:** communities need a way to flag content.
 
-**Approach:** a reporting flow was added for challenges.
+**Approach:** a reporting flow for challenges.
 
 **Trade-off:** reports need someone to review them.
 
